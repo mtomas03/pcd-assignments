@@ -6,10 +6,10 @@ Portfolio repository containing all four assignments developed for the **Concurr
 
 | # | Project | Core Paradigms & Technologies | Repository |
 | --- | --- | --- | --- |
-| **01** | **Poool Game** | Java Multithreading (Platform Threads, Custom Monitors), Executor Framework, JPF Model Checking, Petri Nets | [`1st-assignment-pcd`](https://github.com/mtomas03/1st-assignment-pcd) |
-| **02** | **FSStat** | Asynchronous Event-Loops, Reactive Programming (RxJava), Java Virtual Threads | [`2nd-assignment-pcd`](https://github.com/mtomas03/2nd-assignment-pcd) |
-| **03** | **Smart Home Alarm & Odds-and-Evens** | Actor Model (Apache Pekko), Synchronous Message Passing & Channels (Go) | [`3rd-assignment-pcd`](https://github.com/mtomas03/3rd-assignment-pcd) |
-| **04** | **Distributed Systems** | Clustered Actors, Java RMI | [`4th-assignment-pcd`](https://github.com/mtomas03/4th-assignment-pcd) |
+| **1** | **Poool Game** | Java Multithreading (Platform Threads, Custom Monitors), Executor Framework, JPF Model Checking, Petri Nets | [`1st-assignment-pcd`](https://github.com/mtomas03/1st-assignment-pcd) |
+| **2** | **FSStat** | Asynchronous Event-Loops, Reactive Programming (RxJava), Java Virtual Threads | [`2nd-assignment-pcd`](https://github.com/mtomas03/2nd-assignment-pcd) |
+| **3** | **Smart Home Alarm & Odds-and-Evens** | Actor Model (Apache Pekko), Synchronous Message Passing & Channels (Go) | [`3rd-assignment-pcd`](https://github.com/mtomas03/3rd-assignment-pcd) |
+| **4** | **Distributed Systems** | Clustered Actors, Java RMI | [`4th-assignment-pcd`](https://github.com/mtomas03/4th-assignment-pcd) |
 
 ## Detailed Breakdown
 
