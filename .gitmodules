@@ -1,0 +1,12 @@
+[submodule "1st-assignment-pcd"]
+	path = 1st-assignment-pcd
+	url = https://github.com/mtomas03/1st-assignment-pcd
+[submodule "2nd-assignment-pcd"]
+	path = 2nd-assignment-pcd
+	url = https://github.com/mtomas03/2nd-assignment-pcd
+[submodule "3rd-assignment-pcd"]
+	path = 3rd-assignment-pcd
+	url = https://github.com/mtomas03/3rd-assignment-pcd
+[submodule "4th-assignment-pcd"]
+	path = 4th-assignment-pcd
+	url = https://github.com/mtomas03/4th-assignment-pcd
